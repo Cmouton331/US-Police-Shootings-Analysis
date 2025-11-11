@@ -47,3 +47,15 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Local data (do not push raw or processed data)
+data/
+data/raw/
+data/intermediate/
+data/processed/
+
+# Outputs / figures
+outputs/
+figures/
+plots/
+
